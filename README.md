@@ -1,0 +1,1 @@
+This application was quite similar to the Lab 13.2, the structure is almost the same. The main program is in the server.js, API endpoints are defined in the productRoutes.js. The completed application was tested using Postman.
